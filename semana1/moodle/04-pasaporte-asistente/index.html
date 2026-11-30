@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pasaporte de mi primer asistente</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 0 15px;
+      background-color: #f4f1ea;
+    }
+    .paso {
+      background-color: white;
+      border-left: 5px solid #3b6ea5;
+      padding: 10px 15px;
+      margin-bottom: 15px;
+    }
+    .etiqueta {
+      font-weight: bold;
+      color: #3b6ea5;
+    }
+    .limite {
+      background-color: #fff3cd;
+      padding: 8px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Reto en Moodle 3: pasaporte del asistente que voy a construir en el entrenamiento.
+       Son 5 pasos, cada uno en una sección con su id y la clase "paso". -->
+
+  <h1 id="titulo-pasaporte">Pasaporte de mi primer asistente</h1>
+
+  <!-- Paso 1: nombre del asistente -->
+  <section id="paso-nombre" class="paso">
+    <p class="etiqueta">1. Nombre</p>
+    <p>Repasín</p>
+  </section>
+
+  <!-- Paso 2: qué necesidad resuelve -->
+  <section id="paso-necesidad" class="paso">
+    <p class="etiqueta">2. Necesidad</p>
+    <p>Ayudar a repasar los temas de Algoritmia de cada semana con preguntas cortas.</p>
+  </section>
+
+  <!-- Paso 3: quién lo va a usar -->
+  <section id="paso-usuarios" class="paso">
+    <p class="etiqueta">3. ¿Quién lo usa?</p>
+    <p>Mis compañeras y compañeros del curso que están empezando a programar.</p>
+  </section>
+
+  <!-- Paso 4: qué hace una regla, un modelo y una persona -->
+  <section id="paso-rmh" class="paso">
+    <p class="etiqueta">4. Regla, modelo o humano</p>
+    <ul>
+      <li><strong>R:</strong> si la pregunta está vacía, pide que la escriban.</li>
+      <li><strong>M:</strong> explica un tema con palabras sencillas usando el material de clase.</li>
+      <li><strong>H:</strong> la profe o el TL revisan las respuestas sobre notas y entregas.</li>
+    </ul>
+  </section>
+
+  <!-- Paso 5: el límite del asistente -->
+  <section id="paso-limite" class="paso">
+    <p class="etiqueta">5. Límite</p>
+    <p class="limite">Repasín ayuda a repasar los temas de la clase, pero todavía no debe
+      dar notas ni responder cosas que no estén en el material.</p>
+  </section>
+</body>
+</html>
