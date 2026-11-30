@@ -9,6 +9,7 @@ Todos los ejercicios están solucionados en **JavaScript** (se ejecutan con `nod
 | Semana | Tema | Carpeta |
 |--------|------|---------|
 | 1 | ¿Algoritmo o IA? | [semana1](semana1/README.md) |
+| 2 | El recorrido de una respuesta y las decisiones lógicas | [semana2](semana2/README.md) |
 
 Dentro de cada semana hay tres carpetas:
 
