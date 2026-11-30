@@ -49,5 +49,3 @@ El pasaporte (`moodle/04-pasaporte-asistente/index.html`) se abre directamente e
 - Una **regla** se escribe como "si... entonces" y la decide una persona.
 - Un **modelo** aprende patrones de muchos ejemplos y puede equivocarse.
 - Lo **importante o dudoso** (notas, dinero, datos personales) lo debe revisar una persona.
-
-> Nuestro asistente ayuda a repasar los temas de la clase, pero todavía no debe dar notas ni inventar respuestas que no estén en el material.
